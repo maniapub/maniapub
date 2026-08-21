@@ -14,3 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+maniapub comes from trackmania
+https://haunt.gg/pix
+https://imnico.xyz
+https://last.fm/user/PixyCola
